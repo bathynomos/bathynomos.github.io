@@ -3,7 +3,7 @@ version = 1
 [[annotations]]
 path = ["**"]
 precedence = "closest"
-SPDX-FileCopyrightText = "2026 The Hearth Authors"
+SPDX-FileCopyrightText = "2026 The BathynomOS Authors"
 SPDX-License-Identifier = "GPL-3.0-or-later"
 
 [[annotations]]
@@ -29,24 +29,24 @@ SPDX-License-Identifier = "CC0-1.0"
 [[annotations]]
 path = ["img/home.webp", "img/home-narrow.webp", "img/library.webp", "img/import.webp", "img/first-boot.webp", "img/settings.webp"]
 precedence = "override"
-SPDX-FileCopyrightText = ["2026 The Hearth Authors", "The authors of the games shown, listed in index.html"]
+SPDX-FileCopyrightText = ["2026 The BathynomOS Authors", "The authors of the games shown, listed in index.html"]
 SPDX-License-Identifier = "GPL-3.0-or-later AND GPL-3.0-only AND MPL-2.0 AND CC-BY-4.0 AND MIT AND Zlib AND CC0-1.0"
 
 [[annotations]]
 path = "img/cinema.webp"
 precedence = "override"
-SPDX-FileCopyrightText = ["2026 The Hearth Authors", "Blender Foundation (https://studio.blender.org)"]
+SPDX-FileCopyrightText = ["2026 The BathynomOS Authors", "Blender Foundation (https://studio.blender.org)"]
 SPDX-License-Identifier = "GPL-3.0-or-later AND CC-BY-3.0 AND CC-BY-4.0"
 
 [[annotations]]
 path = "img/reader.webp"
 precedence = "override"
-SPDX-FileCopyrightText = ["2026 The Hearth Authors", "Winsor McCay (1869-1934)"]
+SPDX-FileCopyrightText = ["2026 The BathynomOS Authors", "Winsor McCay (1869-1934)"]
 SPDX-License-Identifier = "GPL-3.0-or-later AND CC-PDM-1.0"
 
-# The name of Hearth over its home screen.
+# The name of BathynomOS over its home screen.
 [[annotations]]
 path = "img/share.png"
 precedence = "override"
-SPDX-FileCopyrightText = ["2026 The Hearth Authors", "The authors of the games shown, listed in index.html", "2018 The Manrope Project Authors (https://github.com/googlefonts/manrope)"]
+SPDX-FileCopyrightText = ["2026 The BathynomOS Authors", "The authors of the games shown, listed in index.html", "2018 The Manrope Project Authors (https://github.com/googlefonts/manrope)"]
 SPDX-License-Identifier = "GPL-3.0-or-later AND GPL-3.0-only AND MPL-2.0 AND CC-BY-4.0 AND MIT AND Zlib AND CC0-1.0 AND OFL-1.1"
