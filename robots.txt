@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bathynomos.github.io/sitemap.xml
