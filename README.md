@@ -2,7 +2,7 @@
 
 The website of [BathynomOS](https://github.com/bathynomos/bathynomos), at <https://bathynomos.github.io>.
 
-One page of plain HTML and CSS: no script, no build, and nothing loaded from another site. To see it, open `index.html`. GitHub Pages publishes what is on `main`.
+One page of plain HTML and CSS: no JavaScript, no build, and nothing loaded from another site. To see it, open `index.html`. GitHub Pages publishes what is on `main`.
 
 - The words follow the README of BathynomOS: when something starts to work there, this page changes too.
 - The look follows [BathynomOS's design system](https://github.com/bathynomos/bathynomos/blob/main/docs/design/design-system.md).
