@@ -134,12 +134,13 @@
     </div>
     <div>
       <h3>Open Paper as the Kindle starts</h3>
-      <p>Only with the KUAL menu for now, and little tried yet: it adds a file to the Kindle's system. Choose “Open Paper as the Kindle starts”, and “No longer open Paper as the Kindle starts” to take it back.</p>
+      <p>Only with the KUAL menu for now, and little tried yet: it adds a file to the Kindle's system. Charge the Kindle above 50%, then choose “Open Paper as the Kindle starts”. “No longer open Paper as the Kindle starts” takes it back.</p>
+      <p>If Paper gets in the way, create a file named <code>paper-off</code> next to the <code>books</code> folder from a computer: the Kindle then starts as usual.</p>
     </div>
     <div>
       <h3>Remove Paper</h3>
       <p>In Paper, sign out of your servers. If you have KUAL, choose “No longer open Paper as the Kindle starts” there, then “Go back to the copied version of Paper”.</p>
-      <p>From a computer, delete <code>bathynomos-paper</code> in <code>extensions</code>, <code>bathynomos-paper.sh</code> in <code>documents</code>, and the file <code>WIFI_NO_NET_PROBE</code>. Your books stay.</p>
+      <p>From a computer, delete <code>bathynomos-paper</code> in <code>extensions</code>, <code>bathynomos-paper.sh</code> in <code>documents</code>, and the file <code>WIFI_NO_NET_PROBE</code> next to these folders. Your books stay. Without KUAL, the versions that came over Wi-Fi stay in the Kindle's memory, unused.</p>
     </div>
   </div>
 </section>
@@ -149,7 +150,7 @@
   <div>
     <details open><summary>What happens to my Amazon books?</summary><p>They stay on the Kindle, in Amazon's interface. Paper does not open them.</p></details>
     <details><summary>Does Paper need the internet?</summary><p>No. It reads the books of the Kindle without a connection and without an account. Wi-Fi is only for your own server, for updates and to set the clock.</p></details>
-    <details><summary>My Kindle has a passcode. Does it matter?</summary><p>Paper opens, but a computer only sees the books folder once you have left it, and Paper does not open by itself as the Kindle starts.</p></details>
+    <details><summary>My Kindle has a passcode. Does it matter?</summary><p>Paper opens, but a computer only sees the Kindle once you have left Paper, and Paper does not open by itself as the Kindle starts.</p></details>
     <details><summary>Which languages does it speak?</summary><p>English and French, whatever the language of your books.</p></details>
     <details><summary>Something does not work. Where do I say so?</summary><p>On <a href="https://github.com/bathynomos/bathynomos-paper/issues">GitHub</a>. Give the model of your Kindle, the version of its software and that of Paper.</p></details>
   </div>
