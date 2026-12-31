@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>BathynomOS Paper: a new interface for jailbroken Kindles</title>
+<meta name="description" content="BathynomOS Paper takes the place of Amazon's interface on a jailbroken Kindle: no store, no account, just your novels, comics and manga. Free and open source.">
+<meta name="theme-color" content="#101113">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BathynomOS">
+<meta property="og:url" content="https://bathynomos.github.io/paper/">
+<meta property="og:title" content="BathynomOS Paper: a new interface for jailbroken Kindles">
+<meta property="og:description" content="No store, no account, just your novels, comics and manga. Free and open source.">
+<meta property="og:image" content="https://bathynomos.github.io/paper/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://bathynomos.github.io/paper/">
+<link rel="icon" href="../img/icon.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header>
+  <a href="../"><img src="../img/name.svg" width="214" height="34" alt="BathynomOS"></a>
+  <nav aria-label="Main">
+    <a href="#reading">Reading</a>
+    <a href="#install">Install</a>
+    <a href="#questions">Questions</a>
+    <a href="https://github.com/bathynomos/bathynomos-paper">GitHub</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero">
+  <div>
+    <h1>A new interface for your Kindle.</h1>
+    <div>
+      <p>BathynomOS Paper takes the place of Amazon's on a jailbroken Kindle. No store, no account: just your novels, your comics and your manga.</p>
+      <p>It is free and open source, and you can go back to the usual interface whenever you like.</p>
+      <div class="buttons">
+        <a class="button main" href="#install">Install it</a>
+        <a class="button" href="https://github.com/bathynomos/bathynomos-paper">See the code</a>
+      </div>
+    </div>
+  </div>
+  <div class="pages">
+    <img class="screen" src="img/novel.webp" width="824" height="1099" alt="A page of a novel, with nothing around the text but its title and the page number">
+    <img class="screen" src="img/home.webp" width="824" height="1099" alt="The home screen of Paper: the book being read with a button to continue, and four others below">
+    <img class="screen" src="img/comic.webp" width="824" height="1099" alt="A page of the comic Little Nemo in Slumberland, on the whole screen">
+  </div>
+</section>
+
+<section>
+  <div class="notice">
+    <h2>For one Kindle so far: the Paperwhite 5</h2>
+    <p>Paper works on the Kindle Paperwhite 5 (11th generation, 2021), jailbroken. It is the only model it was tried on. Others are being tried: until yours is in the <a href="https://github.com/bathynomos/bathynomos-paper#devices">table of models</a>, do not install Paper on it.</p>
+  </div>
+</section>
+
+<section class="raised" id="reading">
+  <div class="lead">
+    <h2>Made only for reading</h2>
+    <p>Paper opens EPUB novels, and comics in CBZ, CBR or PDF. You bring your own books: those bought on Amazon stay in Amazon's interface.</p>
+  </div>
+  <div class="three">
+    <div>
+      <img class="screen" src="img/library.webp" width="824" height="1099" loading="lazy" alt="The library: covers sorted by author, with buttons for novels, comics and manga">
+      <h3>One library</h3>
+      <p>Novels, comics and manga side by side, by cover or in a list. The home screen keeps the ones you have started.</p>
+    </div>
+    <div>
+      <img class="screen" src="img/server.webp" width="824" height="1099" loading="lazy" alt="A series of six volumes on a server, with buttons to read it and to download it">
+      <h3>Your own server too</h3>
+      <p>If you keep your books on Komga, Kavita, Jellyfin or an OPDS server, they join the same library. Download some to read them anywhere.</p>
+    </div>
+    <div>
+      <img class="screen" src="img/light.webp" width="824" height="1099" loading="lazy" alt="The menu over a page: light and warmth at the top, chapters and size of the text at the bottom">
+      <h3>All at hand over the page</h3>
+      <p>One menu for the light, its warmth, the chapters and the size of the text. In a comic, zoom in and go through the page part by part.</p>
+    </div>
+  </div>
+</section>
+
+<section class="guide" id="install">
+  <div>
+    <h2>Install Paper</h2>
+    <p>You need a computer, a USB cable and a Kindle Paperwhite 5.</p>
+    <div class="notice">
+      <h3>What is at risk</h3>
+      <p>A jailbreak goes around the limits set by Amazon, and you do it at your own risk: it may cost you your warranty, and a mistake may leave a Kindle that no longer starts and cannot be repaired. Do not try it on a Kindle that you cannot afford to lose.</p>
+      <p>Paper replaces no file of the Kindle's system. Opening it as the Kindle starts, which is a choice, adds one.</p>
+    </div>
+  </div>
+  <ol class="steps">
+    <li>
+      <h3>Jailbreak the Kindle</h3>
+      <p>Follow the <a href="https://kindlemodding.org/jailbreaking/">guide of the Kindle Modding community</a> to its end. It finds the way that suits your Kindle, and also stops Amazon's automatic updates, which could undo it. Not every version of the Kindle's software can be jailbroken.</p>
+    </li>
+    <li>
+      <h3>Download Paper</h3>
+      <p>Get the file below on your computer, then extract it. You find three folders in it: <code>extensions</code>, <code>documents</code> and <code>books</code>.</p>
+      <div class="buttons"><a class="button main" href="https://github.com/bathynomos/bathynomos-paper/releases/latest/download/bathynomos-paper-kindle.zip">Download Paper</a></div>
+    </li>
+    <li>
+      <h3>Copy it to the Kindle</h3>
+      <p>Plug the Kindle into the computer and open it. The three folders go at its top level. Where it already has a folder of that name, do not replace it: copy only what is inside.</p>
+      <ul>
+        <li><code>bathynomos-paper</code> goes in <code>extensions</code></li>
+        <li><code>bathynomos-paper.sh</code> goes in <code>documents</code></li>
+        <li>your novels and comics go in <code>books</code></li>
+      </ul>
+      <p>If a Mac does not show the Kindle, it needs a program that does, such as <a href="https://openmtp.ganeshrvel.com">OpenMTP</a>.</p>
+    </li>
+    <li>
+      <h3>Open it</h3>
+      <p>Eject the Kindle and unplug it. “BathynomOS Paper” is now among your books: touch it. If you use KUAL, the menu of older jailbreaks, it is there too.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="raised after">
+  <h2>Once it is installed</h2>
+  <div class="facts">
+    <div>
+      <h3>Add books</h3>
+      <p>Plug the Kindle into a computer, copy the books to its <code>books</code> folder, then eject it. Paper comes back to where you were.</p>
+    </div>
+    <div>
+      <h3>Update Paper</h3>
+      <p>In Paper, open Settings, System, then Update. The new version comes over Wi-Fi. If it does not start, the one before comes back by itself.</p>
+    </div>
+    <div>
+      <h3>Go back to Amazon's interface</h3>
+      <p>In Paper, open Settings, System, then touch “Go back”. Nothing is removed: open Paper again when you like.</p>
+    </div>
+    <div>
+      <h3>Open Paper as the Kindle starts</h3>
+      <p>Only with the KUAL menu for now, and little tried yet: it adds a file to the Kindle's system. Charge the Kindle above 50%, then choose “Open Paper as the Kindle starts”. “No longer open Paper as the Kindle starts” takes it back.</p>
+      <p>If Paper gets in the way, create a file named <code>paper-off</code> next to the <code>books</code> folder from a computer: the Kindle then starts as usual.</p>
+    </div>
+    <div>
+      <h3>Remove Paper</h3>
+      <p>In Paper, sign out of your servers. If you have KUAL, choose “No longer open Paper as the Kindle starts” there, then “Go back to the copied version of Paper”.</p>
+      <p>From a computer, delete <code>bathynomos-paper</code> in <code>extensions</code>, <code>bathynomos-paper.sh</code> in <code>documents</code>, and the file <code>WIFI_NO_NET_PROBE</code> next to these folders. Your books stay. Without KUAL, the versions that came over Wi-Fi stay in the Kindle's memory, unused.</p>
+    </div>
+  </div>
+</section>
+
+<section class="questions" id="questions">
+  <h2>Questions</h2>
+  <div>
+    <details open><summary>What happens to my Amazon books?</summary><p>They stay on the Kindle, in Amazon's interface. Paper does not open them.</p></details>
+    <details><summary>Does Paper need the internet?</summary><p>No. It reads the books of the Kindle without a connection and without an account. Wi-Fi is only for your own server, for updates and to set the clock.</p></details>
+    <details><summary>My Kindle has a passcode. Does it matter?</summary><p>Paper opens, but a computer only sees the Kindle once you have left Paper, and Paper does not open by itself as the Kindle starts.</p></details>
+    <details><summary>Which languages does it speak?</summary><p>English and French, whatever the language of your books.</p></details>
+    <details><summary>Something does not work. Where do I say so?</summary><p>On <a href="https://github.com/bathynomos/bathynomos-paper/issues">GitHub</a>. Give the model of your Kindle, the version of its software and that of Paper.</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <ul class="links">
+    <li><a href="../">BathynomOS</a></li>
+    <li><a href="https://github.com/bathynomos/bathynomos-paper">GitHub</a></li>
+    <li><a href="https://www.youtube.com/@BathynomOS">YouTube</a></li>
+    <li><a href="https://x.com/BathynomOS">X</a></li>
+    <li><a href="https://bsky.app/profile/bathynomos.bsky.social">Bluesky</a></li>
+  </ul>
+  <p>BathynomOS Paper is an independent project, not affiliated with Amazon. Kindle is a trademark of Amazon.com, Inc. or its affiliates. Its code is written with Claude, an AI model, under the direction of the project's owner, and every change has to pass automated tests.</p>
+  <details>
+    <summary>Credits for the pictures</summary>
+    <p>The screens are captures of the real interface. The books shown are in the public domain, and not included in Paper: Little Nemo in Slumberland by Winsor McCay; Strange Case of Dr Jekyll and Mr Hyde by Robert Louis Stevenson; The Adventures of Sherlock Holmes by Arthur Conan Doyle; Dracula by Bram Stoker; Peter Pan by J. M. Barrie; The Time Machine by H. G. Wells; The Wonderful Wizard of Oz by L. Frank Baum. Their covers are those of early editions.</p>
+    <p>Typefaces: <a href="https://github.com/google/fonts/tree/main/ofl/manrope">Manrope</a> and <a href="https://github.com/googlefonts/literata">Literata</a> (OFL-1.1). Icons: <a href="https://github.com/phosphor-icons/core">Phosphor</a> (MIT).</p>
+  </details>
+</footer>
+
+</body>
+</html>

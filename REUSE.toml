@@ -50,3 +50,11 @@ path = "img/share.png"
 precedence = "override"
 SPDX-FileCopyrightText = ["2026 The BathynomOS Authors", "The authors of the games shown, listed in index.html", "2018 The Manrope Project Authors (https://github.com/googlefonts/manrope)"]
 SPDX-License-Identifier = "GPL-3.0-or-later AND GPL-3.0-only AND MPL-2.0 AND CC-BY-4.0 AND MIT AND Zlib AND CC0-1.0 AND OFL-1.1"
+
+# Captures of BathynomOS Paper, with the books that they show, credited at the foot
+# of paper/index.html.
+[[annotations]]
+path = "paper/img/**"
+precedence = "override"
+SPDX-FileCopyrightText = ["2026 The BathynomOS Authors", "2023 Phosphor Icons", "2018 The Manrope Project Authors (https://github.com/googlefonts/manrope)", "2017 The Literata Project Authors (https://github.com/googlefonts/literata)"]
+SPDX-License-Identifier = "GPL-3.0-or-later AND CC-PDM-1.0 AND MIT AND OFL-1.1"
